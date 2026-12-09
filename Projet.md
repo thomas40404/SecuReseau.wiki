@@ -17,7 +17,3 @@ Travail de groupe demandé en fin de cours : concevoir l'examen pratique (2h, sa
 - **Sites autorisés par le pare-feu** : aucun — liste blanche vide, cohérent avec l'esprit déjà vu en TP6 (recherche de CVE hors-ligne via Metasploit).
 - **Évaluation théorique optionnelle** : un QCM de 5 questions (ARP, IDOR vs mass assignment, SYN cookies, SUID, routes Metasploit) et une question ouverte de synthèse demandant de relier chaque mission à une parade D3FEND (vu en TP7).
 
-## Suite
-
-- Semaine de révision : test de l'examen à blanc conçu par un autre groupe.
-- Entretien individuel (10-15 min) pour discuter du travail.
