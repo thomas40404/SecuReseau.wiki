@@ -13,3 +13,7 @@ Compte-rendu des labos du cours de sécurité réseau, dans l'ordre réalisé.
 | [TP7 — Défendre : lire une capture, choisir des parades D3FEND](TP07) | Blue team / détection / forensic | Analyse de capture Wireshark (scan de ports SYN furtif), tactiques ATT&CK (Reconnaissance vs Discovery), matrice D3FEND (Model/Harden/Detect/Isolate/Deceive/Evict/Restore), étude de cas Colonial Pipeline |
 
 Chaque page détaille les missions réalisées, les preuves (captures d'écran), les pièges rencontrés et corrigés en cours de route, et la défense associée à chaque faille.
+
+## Projet de groupe
+
+[Projet — Concevoir l'examen pratique du cours](Projet) : conception de l'examen 2h sans Internet pour ce cours, basée sur l'infrastructure réelle des TP1-TP6.
